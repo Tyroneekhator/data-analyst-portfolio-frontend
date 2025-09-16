@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from "react";
 
-const API_BASE_URL = "http://localhost:5000/api/projects"; // Ensure this matches your backend URL
+// The API_BASE_URL has been updated to your live backend URL on Render.
+const API_BASE_URL = 'https://data-analyst-portfolio-api.onrender.com/api/projects'; 
 
 const skills = {
   "Programming Languages": ["Python", "R", "SQL", "JavaScript"],
